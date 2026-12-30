@@ -1,0 +1,121 @@
+"kunde","kanal","geraet","minuten","umsatz","zufriedenheit"
+1,"Newsletter","Laptop",46,63.61,4
+2,"Social Media","Smartphone",80,94.27,4
+3,"Suche","Laptop",61,50,3
+4,"Suche","Smartphone",33,63.93,3
+5,"Suche","Smartphone",43,47.89,4
+6,"Newsletter","Smartphone",34,55.05,4
+7,"Newsletter","Laptop",62,41.54,3
+8,"Newsletter","Smartphone",70,62.66,4
+9,"Social Media","Laptop",22,9.23,3
+10,"Newsletter","Smartphone",20,48.16,4
+11,"Newsletter","Laptop",80,94.24,5
+12,"Social Media","Smartphone",39,27.02,1
+13,"Social Media","Smartphone",13,5.8,3
+14,"Suche","Laptop",44,51.91,3
+15,"Social Media","Smartphone",8,31.4,2
+16,"Social Media","Smartphone",89,96.22,4
+17,"Social Media","Smartphone",63,63.04,3
+18,"Suche","Smartphone",12,38.22,2
+19,"Social Media","Smartphone",32,42.86,3
+20,"Newsletter","Laptop",16,19.25,3
+21,"Social Media","Smartphone",21,58.47,3
+22,"Social Media","Laptop",45,84.88,5
+23,"Suche","Laptop",46,59.54,3
+24,"Suche","Smartphone",24,5,2
+25,"Social Media","Laptop",84,81.45,4
+26,"Suche","Smartphone",38,36.74,3
+27,"Social Media","Laptop",48,31.82,4
+28,"Suche","Laptop",55,54.88,4
+29,"Social Media","Laptop",31,5,1
+30,"Social Media","Smartphone",30,25.14,3
+31,"Social Media","Laptop",46,83.42,4
+32,"Social Media","Smartphone",53,50.42,4
+33,"Newsletter","Smartphone",67,73.87,3
+34,"Newsletter","Laptop",83,109.91,5
+35,"Suche","Smartphone",29,19.22,3
+36,"Suche","Smartphone",35,64.14,3
+37,"Social Media","Laptop",85,69.56,4
+38,"Newsletter","Smartphone",41,38.88,3
+39,"Social Media","Smartphone",18,41.11,2
+40,"Suche","Smartphone",52,99.95,5
+41,"Social Media","Smartphone",47,41.61,3
+42,"Suche","Laptop",52,47.86,4
+43,"Social Media","Smartphone",18,35.17,1
+44,"Suche","Smartphone",40,34.45,3
+45,"Newsletter","Smartphone",17,31.03,3
+46,"Suche","Laptop",86,90.23,5
+47,"Newsletter","Laptop",60,60.09,4
+48,"Suche","Laptop",100,110.65,5
+49,"Suche","Laptop",63,73.32,4
+50,"Newsletter","Laptop",39,70.99,5
+51,"Newsletter","Laptop",39,54.35,3
+52,"Social Media","Smartphone",15,5,1
+53,"Suche","Smartphone",31,56.91,3
+54,"Newsletter","Laptop",57,69.03,4
+55,"Newsletter","Laptop",61,68.35,3
+56,"Suche","Laptop",48,25.62,2
+57,"Social Media","Smartphone",25,41.52,2
+58,"Newsletter","Laptop",106,47.35,4
+59,"Newsletter","Smartphone",85,95.54,5
+60,"Suche","Smartphone",59,75.52,5
+61,"Newsletter","Smartphone",46,63.5,4
+62,"Newsletter","Smartphone",41,45.95,4
+63,"Suche","Smartphone",36,41.17,4
+64,"Suche","Laptop",63,46.54,4
+65,"Social Media","Laptop",74,58.96,3
+66,"Newsletter","Laptop",50,38.36,4
+67,"Social Media","Smartphone",31,5,2
+68,"Suche","Smartphone",33,35.85,3
+69,"Social Media","Smartphone",40,69.63,4
+70,"Newsletter","Smartphone",34,52.54,4
+71,"Suche","Smartphone",25,27,4
+72,"Suche","Laptop",59,73.89,4
+73,"Newsletter","Laptop",45,45.93,3
+74,"Suche","Smartphone",55,67.01,4
+75,"Social Media","Laptop",57,64.74,3
+76,"Newsletter","Laptop",44,69.95,3
+77,"Newsletter","Laptop",37,61.23,5
+78,"Newsletter","Laptop",66,63.33,2
+79,"Suche","Smartphone",29,15.56,2
+80,"Newsletter","Laptop",58,46.16,3
+81,"Suche","Smartphone",45,68.9,4
+82,"Suche","Laptop",75,95.43,5
+83,"Newsletter","Laptop",48,23.22,2
+84,"Suche","Smartphone",63,67.8,5
+85,"Newsletter","Laptop",54,55.97,5
+86,"Suche","Smartphone",18,17.72,2
+87,"Suche","Smartphone",37,49.79,3
+88,"Newsletter","Smartphone",31,27.63,2
+89,"Suche","Laptop",96,124.75,5
+90,"Newsletter","Laptop",27,5,1
+91,"Newsletter","Laptop",120,131.49,5
+92,"Social Media","Smartphone",49,20.7,2
+93,"Newsletter","Laptop",56,73.9,5
+94,"Social Media","Smartphone",36,49.84,4
+95,"Suche","Laptop",42,52.38,4
+96,"Suche","Laptop",40,76.9,3
+97,"Social Media","Smartphone",36,25.13,4
+98,"Suche","Laptop",50,97.98,4
+99,"Suche","Laptop",77,60.74,2
+100,"Suche","Smartphone",19,29.49,1
+101,"Suche","Smartphone",35,66.49,3
+102,"Newsletter","Laptop",74,87.84,4
+103,"Newsletter","Smartphone",120,117.3,5
+104,"Suche","Smartphone",23,36.45,2
+105,"Newsletter","Laptop",51,34.14,3
+106,"Social Media","Smartphone",25,19.23,2
+107,"Newsletter","Smartphone",120,136.66,5
+108,"Newsletter","Laptop",15,5.45,1
+109,"Newsletter","Laptop",78,90.97,5
+110,"Newsletter","Smartphone",60,40.98,2
+111,"Social Media","Smartphone",45,58.58,5
+112,"Social Media","Smartphone",52,68.02,3
+113,"Suche","Laptop",115,112.4,5
+114,"Social Media","Laptop",38,36.34,4
+115,"Suche","Laptop",34,33.21,2
+116,"Social Media","Laptop",35,43.05,3
+117,"Suche","Laptop",46,47.89,1
+118,"Suche","Laptop",52,45.06,3
+119,"Suche","Laptop",64,78.38,5
+120,"Suche","Laptop",22,390,4
