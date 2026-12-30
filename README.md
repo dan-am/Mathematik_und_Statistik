@@ -2,7 +2,7 @@
 
 R-Skripte, Übungen und eine Excel-Mappe zum Bachelormodul AMS02 „Angewandte Mathematik und Statistik“ an der Digital Business University (DBU), Prof. Dr. Daniel Ambach. Das Material reicht von Mengen und Summenzeichen über die deskriptive Statistik und die lineare Regression bis zu diskreten und stetigen Verteilungen.
 
-Alle Beispieldaten sind für dieses Repository erfunden oder in R enthalten. Beschreibungen, Aufgaben und Ergebnisse können deshalb vom Material im Kurs abweichen.
+Das Material lehnt sich an den Kurs an. Alle Beispieldaten sind fiktiv oder in R enthalten, viele Aufgaben und Ergebnisse weichen deshalb vom Kursmaterial ab. Es steht unter der Lizenz [CC BY 4.0](#lizenz).
 
 ## Loslegen
 
@@ -67,3 +67,11 @@ Einige Voreinstellungen von R weichen von den Definitionen in diesem Material ab
 ## Daten
 
 Alle CSV-Dateien und die Zahlen in den Skripten sind fiktiv, Ähnlichkeiten mit echten Unternehmen oder Personen sind Zufall. Die Gruppenarbeit und eine Zusatzaufgabe nutzen Datensätze, die R mitliefert (`mtcars`, `airquality`, `iris`, `attitude`, `faithful`, `anscombe`); ihre Quellen nennt die Hilfe, etwa `?mtcars`. CSV-Format: Komma als Trennzeichen, Punkt als Dezimalzeichen, UTF-8.
+
+## Lizenz
+
+Texte, Aufgaben, Skripte, CSV-Dateien und die Excel-Mappe stehen unter [Creative Commons Namensnennung 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.de), den vollständigen Text enthält [`LICENSE`](LICENSE). Du darfst das Material teilen und verändern, auch kommerziell. Nenne dabei den Urheber, verlinke die Lizenz und mach Änderungen kenntlich, zum Beispiel so:
+
+> „Mathematik und Statistik mit R und Excel“, Daniel Ambach, https://github.com/dan-am/Mathematik_und_Statistik, CC BY 4.0
+
+Die Datensätze, die R mitliefert, gehören nicht dazu. Die Skripte rufen sie nur auf, für sie gelten die Lizenz von R und die Quellen in der Hilfe.
